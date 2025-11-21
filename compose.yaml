@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: 'postgres:latest'
+    environment:
+      - 'POSTGRES_DB=auth-service-db'
+      - 'POSTGRES_PASSWORD=ahsas125'
+      - 'POSTGRES_USER=postgres'
+    ports:
+      - '5443:5432'
