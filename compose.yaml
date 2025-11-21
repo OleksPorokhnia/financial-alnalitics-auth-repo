@@ -3,7 +3,7 @@ services:
     image: 'postgres:latest'
     environment:
       - 'POSTGRES_DB=auth-service-db'
-      - 'POSTGRES_PASSWORD=ahsas125'
-      - 'POSTGRES_USER=postgres'
+      - 'POSTGRES_PASSWORD=${DB_PASSWORD}'
+      - 'POSTGRES_USER=${DB_USERNAME}'
     ports:
       - '5443:5432'
